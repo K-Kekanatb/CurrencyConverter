@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+    <servlet>
+        <servlet-name>RTDConversionServlet</servlet-name>
+        <servlet-class>za.ac.tut.controller.RTDConversionServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>DTRConversionServlet</servlet-name>
+        <servlet-class>za.ac.tut.controller.DTRConversionServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RTDConversionServlet</servlet-name>
+        <url-pattern>/RTDConversionServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>DTRConversionServlet</servlet-name>
+        <url-pattern>/DTRConversionServlet</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <session-timeout>
+            30
+        </session-timeout>
+    </session-config>
+</web-app>

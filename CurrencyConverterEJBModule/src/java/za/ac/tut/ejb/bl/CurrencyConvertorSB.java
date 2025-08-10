@@ -14,9 +14,12 @@ import javax.ejb.Stateless;
 @Stateless
 public class CurrencyConvertorSB implements CurrencyConvertorSBLocal {
 
+    private final Double DOLLAR_RATE = 20.00;
+    
     @Override
     public Double dollarToRand(double dollar) {
-        return null;
+        double rand = dollar * DOLLAR_RATE;
+        return rand;
     }
 
     // Add business logic below. (Right-click in editor and choose
@@ -24,6 +27,7 @@ public class CurrencyConvertorSB implements CurrencyConvertorSBLocal {
 
     @Override
     public Double randToDollar(double rand) {
-        return null;
+        double dollar = rand / DOLLAR_RATE;
+        return dollar;
     }
 }
